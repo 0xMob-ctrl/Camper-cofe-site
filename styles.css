@@ -3,6 +3,9 @@
   padding: 0;
   box-sizing: border-box;  
 }
+html {
+  scroll-behavior: smooth;
+}
 body {
   background-color: #3B2417;
   margin: auto;
@@ -10,7 +13,6 @@ body {
   height: 100vh;
 }
 nav {
-  /*background-color: #24180f;*/
   background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.9));
   display: flex;
   justify-content: space-between;
@@ -20,8 +22,10 @@ nav {
 }
 
 .logo{
+  margin-left: -15px;
+  margin-top: -15px;
   color: #E19E00;
-  font-size: 1rem;
+  font-size: 10px;
   font-family: arial, sans-serif;
 }
 .nav-links{
@@ -36,10 +40,15 @@ nav {
   text-decoration: none;
 }
 .hero {
-background-image: linear-gradient(to left,rgba(0,0,0,0.1), rgba(0,0,0,1.0)), url("img/cafe3.jpg");
+background-image: linear-gradient(to left,rgba(0,0,0,0.1), rgba(0,0,0,1.0)), url("img/cf.png");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; 
 }
 .hero-section{
   max-width: 50%;
@@ -54,9 +63,11 @@ background-image: linear-gradient(to left,rgba(0,0,0,0.1), rgba(0,0,0,1.0)), url
 .hero-section h1{
   color: #E19E00;
   font-family: arial;
+  font-size: 27px;
 }
 .hero-section h1 + p {
   color: #FFBB79;
+  font-size: 13px;
 }
 button {
   background-color: #E5A000;
@@ -66,7 +77,16 @@ button {
   border: 1px solid black;
   color: #160D08
 }
+.hero a{
+  text-decoration: none;
+  color: black;
+}
+#menu, #sobre, #contacto {
+  padding:60px 30px ;
+}
 #menu h2{
+  color: #E19E00; 
+  font-size: 24px;
   text-align: center;
 }
 hr {
@@ -82,10 +102,6 @@ hr {
   text-align: center;
   font-size: 10px;
   color: #FFBB79;
-}
-h2 {
-  color: #E19E00; 
-  font-size: 20px;
 }
 .card-container {
   display: grid;
@@ -187,4 +203,69 @@ footer {
 }
 footer p{
   margin-right: 20px;
+}
+.img-py {
+  margin: auto 5px;
+  padding: auto;
+  width: 100%;
+  overflow: hidden;
+}
+.img-py img{
+  width: 97%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.img-sy {
+  width: 100%;
+  display: flex;
+  gap: 3px;
+  margin: 5px;
+}
+.img-sy img{
+  width: 47%;
+  border-radius: 12px;
+}
+ .h1{
+  margin: 20px;
+  padding: 30px;
+  font-size: 30px;
+  background: linear-gradient( to right,#E19E00, rgba(0,0,0,0.01));
+  
+   border-radius: 12px;
+}
+#coffee{
+  background-image: linear-gradient( to left, rgba(0,0,0,0.36), rgba(0,0,0,1.0));
+  color: white;
+}
+#coffee h2 {
+   text-align: center;
+  color: #E19E00;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+#coffee p {
+  
+  font-size: 16px;
+  color:#FFBB79;
+}
+#coffee li{
+  color: hwb(0 75% 25%);
+  font-size: 16px;
+}
+#coffee h3 {
+  text-align: center;
+  color: #E19E00;
+  font-size: 20px;
+}
+.li {
+  font-size: 18px;
+  color: white;
+}
+.body-cafe button{
+  background-color: #3B2417;
+  color: #E19E00; 
+  margin: 15px 5px 15px 10px;
+  padding: 10px 30px;
+  border: 1px solid #E19E00;
 }
