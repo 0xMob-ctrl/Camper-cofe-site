@@ -12,7 +12,7 @@ body {
   padding: auto;
   height: 100vh;
 }
-nav {
+/*nav {
   background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.9));
   display: flex;
   justify-content: space-between;
@@ -38,6 +38,75 @@ nav {
 .nav-links a{
   color: #E19E00;
   text-decoration: none;
+}*/
+header{
+ background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.9));
+ width: 100%;
+}
+.nav-container{
+  display: flex;
+  justify-content: space-between;
+  max-width: 1200px;
+  padding: 20px 5%;
+  align-items: center;
+  margin: auto;
+}
+.logo { 
+  font-size: 22px;
+  color: #E19E00;
+  text-decoration: none;
+}
+nav {
+  display: flex;
+  gap: 30px; 
+  align-items: center;
+}
+nav a{
+  text-decoration: none;
+  color: #E19E00;
+}
+.menu-button {
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+  cursor: pointer;
+  gap: 6px;
+  transition: 0.3s ease;
+}
+.menu-button span{
+  background-color: #E19E00;
+  width: 27px;
+  height: 3px;
+  border-radius: 50px;
+}
+#menu-btn {
+  opacity: 0;
+  pointer-events: none;
+  position: absolute;
+}
+@media (max-width: 768px) {
+  .nav-container {
+    flex-wrap: wrap; 
+ }
+  nav {
+    display: none;
+    flex-direction: column;
+    gap:0; 
+    padding-top: 15px;
+    width: 100%;
+    align-items: flex-start;
+  }
+  nav a{
+    border-bottom: 1px solid #252b38;
+    padding: 13px 0;
+    width: 100%;
+  }
+  #menu-btn:checked ~ nav {
+    display: flex;
+  }
+  #menu-btn:checked + .menu-button{
+    transform: rotate(90deg);
+  }
 }
 .hero {
 background-image: linear-gradient(to left,rgba(0,0,0,0.1), rgba(0,0,0,1.0)), url("img/cf.png");
@@ -55,7 +124,7 @@ background-image: linear-gradient(to left,rgba(0,0,0,0.1), rgba(0,0,0,1.0)), url
 }
 .hero-section p{
   color: white;
-  font-size: 10px;
+  font-size: 14px;
 }
 .hero-section h1, p{
   margin-left: 10px;
@@ -63,11 +132,11 @@ background-image: linear-gradient(to left,rgba(0,0,0,0.1), rgba(0,0,0,1.0)), url
 .hero-section h1{
   color: #E19E00;
   font-family: arial;
-  font-size: 27px;
+  font-size: 34px;
 }
 .hero-section h1 + p {
   color: #FFBB79;
-  font-size: 13px;
+  font-size: 17px;
 }
 button {
   background-color: #E5A000;
